@@ -95,11 +95,9 @@ Deleting a case originally orphaned its drafts and documents, because most refer
 
 ## Screenshots
 
-*Add screenshots or a short demo video here (use demo data only).*
-
-| Home | Drafting with Co-Pilot | Citation badges |
+| Home | Drafting with Co-Pilot | Citation Badges |
 |---|---|---|
-| `screenshot-1.png` | `screenshot-2.png` | `screenshot-3.png` |
+| <img width="100%" alt="Home" src="https://github.com/user-attachments/assets/ebc72720-bbed-4b77-ac63-868d55dcd4dd" /> | <img width="100%" alt="Drafting with Co-Pilot" src="https://github.com/user-attachments/assets/ec5c7a0c-1eb4-4a9c-9986-d0b8190c15ca" /> | <img width="100%" alt="Citation Badges" src="https://github.com/user-attachments/assets/b6a18c53-5e4d-461a-b519-39cc3e8742e4" /> |
 
 ---
 
